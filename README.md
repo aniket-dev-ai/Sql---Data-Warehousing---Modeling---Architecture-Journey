@@ -94,33 +94,8 @@ sql-data-analytics-journey/
         └── capstone/ 
 ```
 
-Only create a project folder when work on that project begins. Empty folders are not required.
 
-## Daily learning log
-
-I use one running file at `learning-log/README.md` instead of creating a separate file for every day. Each update should take only a few minutes.
-
-Suggested daily entry:
-
-```markdown
-## Day 01 | YYYY-MM-DD
-
-### Topics covered
-- 
-
-### Key takeaways
-- 
-- 
-
-### Practice completed
-- 
-
-### Challenge / question
-- 
-
-### Next session
-- 
-```
+---
 
 I will record meaningful learning and completed practice, rather than posting activity just to maintain a contribution streak.
 
